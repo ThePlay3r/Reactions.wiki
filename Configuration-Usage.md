@@ -3,7 +3,7 @@
 <details>
  <summary> Navigation</summary>
 
-**|** [`Reaction`](#reaction)
+**|** [`Reaction`](#reaction) <br>
 **|** [`Words`](#words)
 </details>
 
@@ -40,7 +40,25 @@ reactions
    title:
     enabled: false # Should we use broadcast information on screen?
     start:
-     <PLJRApi Title>
-   actionbar:    
-    
-   
+     <PLJRApi Title>: ...
+    end:
+     <PLJRApi Title>: ...
+    no-winner:
+     <PLJRApi Title>: ...
+   actionbar:
+    enabled: false # Should we use broadcast information in actionbar?
+    start:
+     <PLJRApi Actionbar>: ...
+    end:
+     <PLJRApi Actionbar>: ...
+    no-winner:
+     <PLJRApi Actionbar>: ...
+```
+
+----
+### Words:
+```yaml
+words: # List of words, on start of every "WORD_" reaction, one will be randomly selected and used.
+ - "word1"
+ - "word2"
+```   
