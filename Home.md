@@ -35,6 +35,6 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/Reactions/issue
  <summary>📁 Configuration</summary>
 
 **|** [`Default Configuration`](https://github.com/ThePlay3r/Reactions/blob/master/src/main/resources/config.yml) <br>
-**|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+**|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage) <br>
 **|** [`Plugin Usage`](https://github.com/ThePlay3r/Reactions/wiki/Configuration-Usage)
 </details>
