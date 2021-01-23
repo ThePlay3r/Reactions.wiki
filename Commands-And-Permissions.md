@@ -7,9 +7,7 @@
 
 - [Admin Commands](#admin-commands)
   - [`/areactions help`](#areactions-help)
-  - [`/areactions restart`](#areactions-restart)
-  - [`/areactions end`](#areactions-end)
-  - [`/areaction start`](#areactions-start)
+  - [`/areactions reload`](#areactions-reload)
 
 ----
 # Player Commands
@@ -17,9 +15,8 @@ These commands are intended to be used by players. <br>
 Player needs to have permission `reactions.use` to use any of these.
 
 ----
-#### `/playtime [player]`
+#### `/reactions [player]`
 **Permission**: <br>
-reactions.use <br>
 reactions.use.others
 
 **Description**: <br>
@@ -60,34 +57,12 @@ Sends help message to player.
 `/areactions help`
 
 ----
-#### `/areactions restart`
+#### `/areactions reload`
 **Permission**: <br>
-areactions.restart
+areactions.reload
 
 **Description**:
-Stopts current and starts a brand new reaction.
+Reloads all configuration files, not recommended.
 
 **Example**: <br>
-`/areactions restart`
-
-----
-#### `/areactions end`
-**Permission**: <br>
-areactions.end
-
-**Description**: <br>
-Stops reactions.
-
-**Example**: <br>
-`/areactions end`
-
-----
-#### `/areactions start`
-**Permission**: <br>
-areactions.start
-
-**Description**: <br>
-Starts reactions.
-
-**Example**: <br>
-`/areactions starts`
+`/areactions reload`
